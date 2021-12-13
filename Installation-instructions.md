@@ -28,5 +28,5 @@ server {
 @ server: Nginx is listening port 80 and the `server_name` will be your server name, where can be accessed with ```http://localhost/```. `proxy_pass` is the same as upstream (backend), thus nginx will redirect the requests there. 
 
 2. Then lets move sites-available to sites-enabled with hard symbolic link: `sudo ln -s /etc/nginx/sites-available/online-store /etc/nginx/sites-enabled`
-3. Final step is to restaret Nginx service with `sudo service nginx restart`
+3. Final step is to restart Nginx service with `sudo service nginx restart`
 4. Start your application. You can check from `http://localhost/` that the products are there in json-format, as some of the servers has responsed to get-request. 
