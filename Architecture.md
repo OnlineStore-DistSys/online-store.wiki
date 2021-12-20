@@ -1,1 +1,1 @@
-<img src="https://github.com/OnlineStore-DistSys/online-store/blob/main/images/architecture.png" width="600">
+<img src="https://github.com/OnlineStore-DistSys/online-store/blob/main/images/architecture.png" width="1024">
