@@ -1,1 +1,1 @@
-Page for architecture.
+<img src="https://github.com/OnlineStore-DistSys/online-store/blob/main/images/architecture.png" width="600">
