@@ -1,4 +1,27 @@
-## Nginx
+At first `git clone` this project. 
+
+## Frontend
+
+Go to the [ui](https://github.com/OnlineStore-DistSys/online-store/tree/main/ui)-package. 
+
+1. Install depencyt with `npm install`
+2. Run the user interface with `npm start`
+
+## Product-service
+
+Go to the [product-service](https://github.com/OnlineStore-DistSys/online-store/tree/main/product-service)-package. Then:
+
+1. Use `npm install` to install all the necessary dependencies.
+2. Create `.env` file to set environment variables.
+3. Run `npm run dev` to develop the service.
+4. Run `npm start` to run server in production.
+
+
+## Redis the messagebroker
+
+The software is using Redis as a messagebroker. [Here](https://redis.io/topics/quickstart) are instructions to install Redis. 
+
+## Nginx the load balancer
 
 The software is using Nginx as a load balancer. These installation instructions are for Linux OS (tested with Ubuntu 18.04 & 20.04). 
 
@@ -30,3 +53,5 @@ server {
 2. Then lets move sites-available to sites-enabled with hard symbolic link: `sudo ln -s /etc/nginx/sites-available/online-store /etc/nginx/sites-enabled`
 3. Final step is to restart Nginx service with `sudo service nginx restart`
 4. Start your application. You can check from `http://localhost/` that the products are there in json-format, as some of the servers has responsed to get-request. 
+
+You will need Nginx in frontend and backend. 
