@@ -1,0 +1,1 @@
+<img src="https://github.com/OnlineStore-DistSys/online-store/blob/main/images/consensus.png" width="1024">
