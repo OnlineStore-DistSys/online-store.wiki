@@ -33,9 +33,9 @@ Next, lets configure Nginx for the application.
 
 ```
 upstream backend {
-  server 127.0.0.1:3001;
-  server 127.0.0.1:3002;
-  server 127.0.0.1:3003;
+  server 127.0.0.1:3001; // here your server <ip:port>
+  server 127.0.0.1:3002; // here your server <ip:port>
+  server 127.0.0.1:3003; // here your server <ip:port>
  }
 
 server {
@@ -55,3 +55,30 @@ server {
 4. Start your application. You can check from `http://localhost/` that the products are there in json-format, as some of the servers has responsed to get-request. 
 
 You will need Nginx in frontend and backend. 
+
+## Environment
+
+You will need .env file for every product-service server with following environemnt variables:
+
+### local environment variables
+
+LOCAL_PS=? // here your server port number
+
+LOCAL_PS_R1=? // here your replica 1. port number
+
+LOCAL_PS_R2=? // here your replica 2. port number
+
+REDIS_PORT=? // here your local redis port number
+
+REDIS_HOST=? // here your local redis ip
+
+### virtual environment variables
+PROD_PS=? // here your virtual machine ip and port number f.ex <ip>:<port>
+
+PROD_PS_R1=? // here your 2. virtual machine ip and port number f.ex <ip>:<port>
+
+PROD_PS_R2=? // here your 3. virtual machine ip and port number f.ex <ip>:<port>
+
+PROD_REDIS_PORT=? // here your virtual machine redis port
+
+PROD_REDIS_HOST=? // here your virtual machine redis ip
