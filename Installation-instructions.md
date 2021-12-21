@@ -56,6 +56,10 @@ server {
 
 You will need Nginx in frontend and backend. 
 
+### Installation script
+
+*Note* that there is `nginx-installation.sh` script for nginx installation at the root of this repository. You can configure the servers in the file `online-store` (at the root) and then run the script with `./nginx-installation.sh` or `sudo ./nginx-installation.sh`. This installation script assumes that the nginx files are at /etc/nginx/* folder. 
+
 ## Environment
 
 You will need .env file for every product-service server with following environemnt variables:
@@ -73,6 +77,7 @@ REDIS_PORT=? // here your local redis port number
 REDIS_HOST=? // here your local redis ip
 
 ### virtual environment variables
+
 PROD_PS=? // here your virtual machine ip and port number f.ex <ip>:<port>
 
 PROD_PS_R1=? // here your 2. virtual machine ip and port number f.ex <ip>:<port>
