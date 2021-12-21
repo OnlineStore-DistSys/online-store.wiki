@@ -1,13 +1,13 @@
 At first `git clone` this project. 
 
-## Frontend
+## Ui the client
 
 Go to the [ui](https://github.com/OnlineStore-DistSys/online-store/tree/main/ui)-package. 
 
 1. Install depencyt with `npm install`
 2. Run the user interface with `npm start`
 
-## Product-service
+## Product-service the server
 
 Go to the [product-service](https://github.com/OnlineStore-DistSys/online-store/tree/main/product-service)-package. Then:
 
@@ -19,7 +19,7 @@ Go to the [product-service](https://github.com/OnlineStore-DistSys/online-store/
 
 ## Redis the messagebroker
 
-The software is using Redis as a messagebroker. [Here](https://redis.io/topics/quickstart) are instructions to install Redis. 
+The software is using Redis as a messagebroker. [Here](https://redis.io/topics/quickstart) are instructions to install Redis. Ensure that you have Redis up with `redis-cli`. 
 
 ## Nginx the load balancer
 
